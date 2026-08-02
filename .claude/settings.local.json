@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(flutter --version)",
+      "Bash(find /Users/mariaprado -name \"flutter\" -type f 2>/dev/null | head -5; ls /Users/mariaprado/ 2>/dev/null)",
+      "Read(//Users/mariaprado/**)",
+      "Bash('/Users/mariaprado/Documents/Proyectos programacion/flutter/bin/flutter' --version)",
+      "Bash(mkdir -p \"/Users/mariaprado/Documents/Proyectos programacion/personal_expenses/lib/core/constants\" \\\\ *)"
+    ],
+    "additionalDirectories": [
+      "/Users/mariaprado/Documents/Proyectos programacion/personal_expenses/lib/core"
+    ]
+  }
+}
